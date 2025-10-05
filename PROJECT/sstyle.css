@@ -1,0 +1,101 @@
+@font-face {
+  font-family: dark;
+  src: url("./Font/Zonex.otf");
+}
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: dark;
+  
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+#main{
+  width: 100%;
+  height: 100%;
+
+  color: black;
+  background: radial-gradient(to top, #3A32C6,#6970FC,#7B82FE);
+  
+}
+/* #main .nav a{
+  text-decoration: none;
+  color: black;
+  padding: 30px 50px;
+  padding-left: 30px;
+  display: inline-block;
+ 
+} */
+
+#main .nav{
+  display: flex;
+  margin: 20px;
+  padding: 10px;
+  justify-content: center;
+  justify-items: center;
+  gap: 30px;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+
+#main > h1{
+  font-size:  220px;
+  font-weight: 400;
+  margin-left: 20px;
+}
+.lestside{
+  position: absolute;
+  margin-top: 150px;
+  margin-left: 40px;
+}
+.lestside h4{
+  margin-top: 50px;
+}
+
+.bottom{
+  position: absolute;
+  margin-top: 430px;
+  margin-left: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.bottom button{
+  margin-left: 1100px;
+
+}
+
+#main > img{
+  height:350px;
+  border-radius: 10%;
+ 
+  background-size: cover;
+}
+#fist{
+  position: absolute;
+  top: 30%;
+  right: 10%;
+ 
+}
+.sec{
+  position: absolute;
+  right: 25%;
+
+}
+.therd{
+  position: absolute;
+  right: 40%;
+  top: 30%;
+}
+
+#main img:hover{
+  
+}
+
+

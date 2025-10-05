@@ -1,0 +1,151 @@
+@font-face {
+  font-family: apple;
+  src: url("./Font/sf-pro-text_semibold.woff2");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: apple;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+}
+
+.home {
+  height: 85%;
+  width: 100%;
+  background-image: url("./IMAGE/hero_iphone_17_pro__bknyzxfk2agi_mediumtall_2x.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.nav {
+  background-color: #454545;
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  position: fixed;
+  border: none;
+  z-index: 1;
+  /* background-color: transparent; */
+}
+.nav a {
+  color: aliceblue;
+  text-decoration: none;
+}
+.nav i {
+  color: whitesmoke;
+}
+
+#center{
+  position: absolute;
+  text-align: center;
+  top: 20%;
+  color: aliceblue;
+  left: 40%;
+  
+}
+
+#center h1{
+  font-size: 52px;
+
+}
+#center h5{
+  font-size: 25px;
+
+}
+#center button{
+  padding: 15px 20px;
+  border-radius: 48px;
+  gap: 20px;
+}
+.button1{
+  background-color: #0077ED;
+  color: white;
+  margin-top: 15px;
+  gap: 20px;
+  border: none;
+}
+.button{
+  background-color: black;
+  border: none;
+  color: #0077ED;
+  border: 1px solid #0077ED ;
+  margin-left: 15px;
+}
+.button:hover{
+  background-color: #0077ED;
+  color: white;
+  
+}
+
+.secondpage{
+  height: 100%;
+  width: 100%;
+
+}
+.secondpage>h1{
+  text-align: center;
+  font-size: 45px;
+  padding-top: 65px;
+}
+
+.secondpage p{
+  text-align: center;
+  padding-top: 10px;
+  font-size: 23px;
+  opacity: 0.8;
+
+  }
+
+  
+ /* .secondpage .btn2{
+    margin-left: 9%;
+    color: #0077ED;
+    border: 1px solid #0077ED;
+  } */
+
+  .btn2:hover{
+    background-color: #0077ED;
+    color: white;
+  }
+
+  .secondpage {
+    background-image: url("./IMAGE/hand.jpg");
+    background-position: center;
+    background-size: cover;
+  } 
+.secondpage .btn{
+  position: absolute;
+  margin-left: 44%;
+  margin-top: 20px;
+  
+}
+
+.btn1{
+  padding: 15px 20px;
+  border-radius: 50px;
+  border: none;
+  background-color: #0077ED;
+  color: white;
+}
+.btn2{
+  padding: 15px 20px;
+  margin-left: 20px;
+  border-radius: 50px;
+  border: none;
+  color: #0077ED;
+  border: 1px solid #0077ED;
+}
