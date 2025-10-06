@@ -1,0 +1,75 @@
+@font-face {
+  font-family: cardsfont;
+  src: url("./Font/RosaneMaison.otf");
+}
+* {
+  padding: 0%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#parent {
+  height: 100%;
+  width: 100%;
+  /* background-color: aqua; */
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cards {
+  width: 300px;
+  height: 360px;
+  background-color: white;
+  border-radius: 30px;
+  box-shadow: -20px 20px 100px black;
+  font-family: cardsfont;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-left: 40px;
+}
+
+.cards img {
+  height: 180px;
+  width: 180px;
+  object-fit: cover;
+  border-radius: 100px;
+  padding-top: -100px;
+}
+.cards h2 {
+  margin-top: 5px;
+  font-weight: 900;
+}
+
+.cards button {
+  padding: 17px;
+  border-radius: 27px;
+  text-align: center;
+  border: none;
+  color: white;
+  margin-top: 20px;
+  background-color: #1198f5;
+  cursor: pointer;
+}
+
+.cards button:hover {
+  background-color: white;
+  color: #1198f5;
+  font-weight: 300;
+  border: 1px solid #1198f5;
+}
+
+.cards:hover{
+  opacity: 0.8;
+  cursor: pointer;
+}
+
