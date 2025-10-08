@@ -1,0 +1,107 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+#main{
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  padding: 30px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  perspective: 5000px;
+  justify-content: space-evenly;
+  
+}
+#main ::-webkit-scrollbar{
+  display: none;
+   
+}
+
+.card{
+  height: 430px;
+  margin-top: 20px;
+  width:  350px;
+  background-color: white;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  transform: rotateY(20deg);
+ 
+
+}
+.card img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: end;
+ 
+}
+
+.buttom{
+  height: 40%;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  bottom: -40%;
+  padding: 30px;
+  transition: all ease 2s;
+  background: linear-gradient(transparent, black);
+}
+
+/* .card:hover img{
+  rotate: 180deg;
+} */
+.card:hover .buttom {
+  bottom: 0;
+}
+.nav:hover .buttom {
+  bottom: 0;
+}
+
+.buttom h3{
+  color: transparent;
+  text-transform: uppercase;
+  font-size: 40px;
+  font-weight: 500;
+  -webkit-text-stroke: 0.8px rgb(167, 240, 248);
+ 
+
+}
+.buttom h4{
+ background-color: white;
+ padding: 13px 15px;
+ border-radius: 50px;
+  
+
+}
+
+.bottom i {
+  color: white;
+}
+.nav{
+  height: 30%;
+  width: 100%;
+  background-color: aqua;
+  border:none ;
+  border-radius: 25px;
+  padding: 20px;
+  background: url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHNjemVzOHpwOTU3dHk2YjVwbWRyMDR2Y3Y3YjF0NXZueDQ2a3pvYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zxxXYJqTlpBnO/giphy.gif) ;
+  background-size: cover;
+  background-position: center;
+  background-position: cover;
+  
+  
+}
+
