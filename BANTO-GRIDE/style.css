@@ -126,30 +126,28 @@ main .rightDiv {
   align-items: center;
 }
 main .centerDiv {
-  background-color: white;
+  background-color: yellow;
   grid-area: centerDiv;
-  padding: 10px;
+  display: flex;
+  position: relative;
 }
 main .centerDiv h1 {
-  font-size: 24px;
-  text-align: start;
-  font-family: Dubb1;
-  font-weight: 600;
-  display: inline-block;
+  display: flex;
+  align-items: start;
+  font-size: 18px;
+  background-color: pink;
 }
 main .centerDiv .smallimage {
-  width: 100%;
-  height: 100%;
   display: flex;
-  justify-content: start;
   align-items: center;
 }
 main .centerDiv .smallimage img {
-  width: 60px;
-  height: 60px;
+  position: obsolute;
+  display: flex;
+  left: 10px;
+  height: 80px;
+  width: 80px;
   border-radius: 50%;
-  object-fit: cover;
-  margin-bottom: 30px;
 }
 main .sectionpart1 {
   background-color: darkgoldenrod;
